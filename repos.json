@@ -1,0 +1,98 @@
+[
+  {
+    "owner": "calcom",
+    "repo": "cal.com",
+    "spec": "docs/api-reference/v2/openapi.json",
+    "description": "Scheduling infrastructure"
+  },
+  {
+    "owner": "directus",
+    "repo": "directus",
+    "spec": "packages/specs/src/openapi.yaml",
+    "description": "Data platform"
+  },
+  {
+    "owner": "backstage",
+    "repo": "backstage",
+    "spec": "plugins/catalog-backend/src/schema/openapi.yaml",
+    "description": "Developer portal"
+  },
+  {
+    "owner": "appwrite",
+    "repo": "appwrite",
+    "spec": "app/config/specs/open-api3-latest-server.json",
+    "description": "Backend platform"
+  },
+  {
+    "owner": "ToolJet",
+    "repo": "ToolJet",
+    "spec": "docs/openapi/scim/index.openapi.yaml",
+    "description": "Low-code platform"
+  },
+  {
+    "owner": "netbox-community",
+    "repo": "netbox",
+    "spec": "contrib/openapi.json",
+    "description": "Network source of truth"
+  },
+  {
+    "owner": "opencost",
+    "repo": "opencost",
+    "spec": "docs/swagger.json",
+    "description": "Kubernetes cost monitoring"
+  },
+  {
+    "owner": "activepieces",
+    "repo": "activepieces",
+    "spec": "docs/openapi.json",
+    "description": "Automation platform"
+  },
+  {
+    "owner": "kubernetes",
+    "repo": "kubernetes",
+    "spec": "api/openapi-spec/swagger.json",
+    "description": "Container orchestration"
+  },
+  {
+    "owner": "swagger-api",
+    "repo": "swagger-petstore",
+    "spec": "src/main/resources/openapi.yaml",
+    "description": "Reference petstore API"
+  },
+  {
+    "owner": "argoproj",
+    "repo": "argo-cd",
+    "spec": "assets/swagger.json",
+    "description": "GitOps continuous delivery"
+  },
+  {
+    "owner": "immich-app",
+    "repo": "immich",
+    "spec": "open-api/immich-openapi-specs.json",
+    "description": "Photo & video management"
+  },
+  {
+    "owner": "photoprism",
+    "repo": "photoprism",
+    "spec": "internal/api/swagger.json",
+    "description": "AI photo app"
+  },
+  {
+    "owner": "n8n-io",
+    "repo": "n8n",
+    "spec": "packages/cli/src/public-api/v1/openapi.yml",
+    "description": "Workflow automation"
+  },
+  {
+    "owner": "redocly",
+    "repo": "redoc",
+    "spec": "demo/openapi.yaml",
+    "description": "API documentation"
+  },
+  {
+    "owner": "jellyfin",
+    "repo": "jellyfin",
+    "spec": "tests/openapi.json",
+    "description": "Media system"
+  }
+]
